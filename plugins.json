@@ -38,5 +38,45 @@
         "description": "1 siteli paket: BelgeselX",
         "url": "https://raw.githubusercontent.com/tvboxdeney-glitch/pevek-eklentileri/builds/BelgeselXPaket.cs3",
         "name": "BelgeselXPaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=thedaddy.li&sz=128",
+        "fileHash": "sha256-fea13ca906a93483b8be6d04f5cd2fcd34a83855b685ddf36ffdc4b1e9012dad",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/tvboxdeney-glitch/pevek-eklentileri",
+        "fileSize": 132154,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "tvboxdeney-glitch"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 12002,
+        "internalName": "DaddyLive",
+        "description": "Daddy live  (thedaddy.li) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/tvboxdeney-glitch/pevek-eklentileri/builds/DaddyLive.cs3",
+        "name": "DaddyLive"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=thedaddy.li&sz=128",
+        "fileHash": "sha256-753062e6e2b6b62daf77f1bf8be5d82e4d68f2b4567e7247af12ac85d33e02e5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/tvboxdeney-glitch/pevek-eklentileri",
+        "fileSize": 132233,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "tvboxdeney-glitch"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "DaddyLivePaket",
+        "description": "1 siteli paket: Daddy live ",
+        "url": "https://raw.githubusercontent.com/tvboxdeney-glitch/pevek-eklentileri/builds/DaddyLivePaket.cs3",
+        "name": "DaddyLivePaket"
     }
 ]
