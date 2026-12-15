@@ -18,5 +18,25 @@
         "description": "BelgeselX (belgeselx.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/tvboxdeney-glitch/pevek-eklentileri/builds/BelgeselX.cs3",
         "name": "BelgeselX"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
+        "fileHash": "sha256-8f34bf1acd7fedef970861346efb490214dd26c8fd5b5877474ae1cdda48fdab",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/tvboxdeney-glitch/pevek-eklentileri",
+        "fileSize": 132502,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "tvboxdeney-glitch"
+        ],
+        "tvTypes": [
+            "Documentary"
+        ],
+        "version": 12001,
+        "internalName": "BelgeselXPaket",
+        "description": "1 siteli paket: BelgeselX",
+        "url": "https://raw.githubusercontent.com/tvboxdeney-glitch/pevek-eklentileri/builds/BelgeselXPaket.cs3",
+        "name": "BelgeselXPaket"
     }
 ]
