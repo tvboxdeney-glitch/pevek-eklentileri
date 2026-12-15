@@ -12,3 +12,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/tvboxdeney
 ## Siteler
 - **BelgeselX** — https://belgeselx.com
 
+## Paketler
+- **BelgeselX**: belgeselx
