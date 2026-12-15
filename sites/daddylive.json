@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Live"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
@@ -58,7 +58,7 @@
     "ajax": []
   },
   "nuvio": {
-    "enabled": false
+    "enabled": true
   },
   "liveUrl": null
 }
