@@ -15,3 +15,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Paketler
 - BelgeselX: belgeselx
+- Daddy live: daddylive
