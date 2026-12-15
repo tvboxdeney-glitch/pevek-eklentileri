@@ -11,3 +11,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Siteler (1)
 - BelgeselX — https://belgeselx.com
+
+## Paketler
+- BelgeselX: belgeselx
