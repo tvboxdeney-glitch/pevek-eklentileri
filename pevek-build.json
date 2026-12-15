@@ -1,12 +1,13 @@
 {
-  "builtAt": "2026-12-15T08:29:25.263Z",
+  "builtAt": "2026-12-15T08:29:47.257Z",
   "repo": "tvboxdeney-glitch/pevek-eklentileri",
   "sites": 2,
-  "bundles": 1,
+  "bundles": 2,
   "cloudstreamModules": [
     "BelgeselX",
     "DaddyLive",
-    "BelgeselXPaket"
+    "BelgeselXPaket",
+    "DaddyLivePaket"
   ],
   "nuvioProviders": 2,
   "errors": []

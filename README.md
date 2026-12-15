@@ -15,3 +15,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/tvboxdeney
 
 ## Paketler
 - **BelgeselX**: belgeselx
+- **Daddy live**: daddylive
