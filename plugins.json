@@ -1,1 +1,22 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
+        "fileHash": "sha256-8d5410373bb7fcf0d1f68ccec4321ae39c2e4bd45a34db007a0730f92f5f9a20",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/tvboxdeney-glitch/pevek-eklentileri",
+        "fileSize": 132447,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "tvboxdeney-glitch"
+        ],
+        "tvTypes": [
+            "Documentary"
+        ],
+        "version": 12005,
+        "internalName": "BelgeselX",
+        "description": "BelgeselX (belgeselx.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/tvboxdeney-glitch/pevek-eklentileri/builds/BelgeselX.cs3",
+        "name": "BelgeselX"
+    }
+]
